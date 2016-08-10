@@ -9,7 +9,7 @@
 
 * [Android Studio - Live Templates](https://github.com/dnshariprasad/android-studio-live-templates)
 
-* [References](https://github.com/dnshariprasad/android-references)
+* [References](https://github.com/dnshariprasad/android-references) and [More] (https://gist.github.com/dnshariprasad/fe9bf7e1621d6cea342c533d112a0811)
 
 ###Examples
 
@@ -18,8 +18,8 @@
 * [Activity Lifecycle](https://github.com/dnshariprasad/android-activity-lifecycle)
 
 * [Click Listeners](https://github.com/dnshariprasad/android-click-listeners)
-
-* [Dialogs](https://github.com/dnshariprasad/android-dialogs-and-pickers)
+ 
+* [Dialogs & Pickers](https://github.com/dnshariprasad/android-dialogs-and-pickers)
 
 * [Recyclerview](https://github.com/dnshariprasad/android-recyclerview) 
 
@@ -51,11 +51,11 @@
 
 > Network
 
-* [HttpUrlConnection](https://github.com/dnshariprasad/android-HttpUrlConnection)
+* [AsyncTask] (https://github.com/dnshariprasad/android-asynctask-ip-api) and [HttpUrlConnection](https://github.com/dnshariprasad/android-HttpUrlConnection)
 
 * [HttpUrlConnection + GSON](https://github.com/dnshariprasad/android-HttpURLConnectionWithGson)
 
-* [Retrofit ip-api.com](https://github.com/dnshariprasad/android-retrofit-ip-api)
+* [Retrofit - ip-api.com](https://github.com/dnshariprasad/android-retrofit-ip-api)
 
 * [Retrofit](https://github.com/dnshariprasad/android-retrofit)
 
@@ -77,6 +77,18 @@
 
 * [Bound Service] ()
 
-> Others
+> API's
+
+* [Google+] ()
+
+* [Facebook] (https://github.com/dnshariprasad/android-facebook-login)
+
+* [Twitter](https://github.com/dnshariprasad/android-twitter-login) 
 
 * [PubNub + FCM] (https://github.com/dnshariprasad/android-pubnub-fcm)
+ 
+
+
+ 
+
+
