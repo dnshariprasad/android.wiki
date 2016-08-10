@@ -1,94 +1,75 @@
 # Android
 
-###Glance
-* [Android - Index](https://github.com/dnshariprasad/android/wiki)
+#####FLOW-1 (Introduction to Android)
+* Android
+* History
+* Versions
+* Architecture
+* DVM
+* Android App Build Process
 
-* [Android - Snippets](https://github.com/dnshariprasad/android/wiki/Android-Code-Snippets)
+#####FLOW-2 (Introduction to Android Studio)
+* ABCS
+* Set Up
+* First App
+* Android Virtual Device (AVD) - Emulator
+* Manifest
+* App Folder Structure
+* Support Libraries
 
-* [Android Studio - Shortcuts](https://github.com/dnshariprasad/android/wiki/Android-Studio-Shortcuts) 
+#####FLOW-3 (Introduction to Android Programming)
+* Activity (Java + XML)
+* Layouts
+* Views
+* R.java
+* Event Handling
+* Activity Lifecycle
+* Styles & Themes
+* Toast
+* Log
 
-* [Android Studio - Live Templates](https://github.com/dnshariprasad/android/wiki/Android-Studio---Live-Templates)
+#####FLOW 4: (Navigation)
+* Intent
+* Explicit Intent
+* Implicit Intent (Including Cam, Gal,email,browser and map)
 
-* [References](https://github.com/dnshariprasad/android/wiki/Android-References) and [More] (https://gist.github.com/dnshariprasad/fe9bf7e1621d6cea342c533d112a0811)
+#####FLOW 5: (Storage)
+* Shared Preferences
+* Internal Storage/External Storage
+* SQLite Databases
 
-###Examples
+#####FLOW 6: (Network Concepts)
+* Tasks(Quick,very Quick, Long)
+* What is web Services ?
+* JSON
+* HttpUrlConnection
+* GSON
+* Retrofit
+* Glide
 
->Activity
+#####FLOW 7 : (Fragment)
+* Lifecycle
+* Sidemenu
 
-* [Activity Lifecycle](https://github.com/dnshariprasad/android-activity-lifecycle)
+#####FLOW 8 : (Broadcastreceiver)
+* System broadcasts
+* Custom Broadcast Receiver
+* Notification
+* GCM/FCM
 
-* [Click Listeners](https://github.com/dnshariprasad/android-click-listeners)
- 
-* [Dialogs & Pickers](https://github.com/dnshariprasad/android-dialogs-and-pickers)
+#####FLOW 9 : (Service)
+* Started Service
+* Bound Service
+* Intent Service
 
-* [Recyclerview](https://github.com/dnshariprasad/android-recyclerview) 
+#####FLOW 10 : (Content Providers)
 
->Intent
+#####FLOW 11 : (Google API)
+* Sign in with Google
+* Google Maps
+* Places
 
-* [Explicit Intent](https://github.com/dnshariprasad/android-explicit-intents)
-
-* [Implicit Intent](https://github.com/dnshariprasad/android-implicit-intent)
-
-* [Camera](https://github.com/dnshariprasad/android-camera)
-
-* [Gallery](https://github.com/dnshariprasad/android-gallery) 
-
-> Storage
-
-* [Shared Preferences](https://github.com/dnshariprasad/android-shared-preferences)
-
-* [Database](https://github.com/dnshariprasad/android-database)
-
-* [External Storage](https://github.com/dnshariprasad/android-external-storage)
-
-* [Internal Storage](http://www.tutorialspoint.com/android/android_internal_storage.htm)
-
-> Fragment
-
-* [Fragment](https://github.com/dnshariprasad/android-fragment)
-
-* [Fragment Transaction](android-fragment-transaction)
-
-> Network
-
-* [AsyncTask] (https://github.com/dnshariprasad/android-asynctask-ip-api) and [HttpUrlConnection](https://github.com/dnshariprasad/android-HttpUrlConnection)
-
-* [HttpUrlConnection + GSON](https://github.com/dnshariprasad/android-HttpURLConnectionWithGson)
-
-* [Retrofit - ip-api.com](https://github.com/dnshariprasad/android-retrofit-ip-api)
-
-* [Retrofit](https://github.com/dnshariprasad/android-retrofit)
-
-> Broadcast Receiver
-
-* [Register Manifest](https://github.com/dnshariprasad/Android-broadcast-receiver-for-Incoming-sms)
-
-* [Register Programmatically](https://github.com/dnshariprasad/Android-broadcast-receiver-register-programmatically)
-
-* [App to App] (https://github.com/dnshariprasad/android-broadcast-app-to-app)
-
-* [Custom](https://github.com/dnshariprasad/Android-Custom-Broadcast-Receiver) 
-
-> Service
-
-* [Unbound Service](https://github.com/dnshariprasad/android-unbound-service)
-
-* [Intent Service]()
-
-* [Bound Service] ()
-
-> API's
-
-* [Google+] ()
-
-* [Facebook] (https://github.com/dnshariprasad/android-facebook-login)
-
-* [Twitter](https://github.com/dnshariprasad/android-twitter-login) 
-
-* [PubNub + FCM] (https://github.com/dnshariprasad/android-pubnub-fcm)
- 
-
-
- 
-
-
+#####FLOW 12: (Miscellaneous)
+* ProGuard
+* Build System - Gradle
+* Publishing Android Application
