@@ -335,8 +335,8 @@
     
     private File createFile(String type) {
         getMediaDirectory();
-        String imageFileName = Constant.SIKKA_NET + "-" + System.currentTimeMillis();
-        File storageDir = new File(Environment.getExternalStorageDirectory() + "/" + Constant.SIKKA_NET);
+        String imageFileName = Constant.AAA+ "-" + System.currentTimeMillis();
+        File storageDir = new File(Environment.getExternalStorageDirectory() + "/" + Constant.AA);
         if (!storageDir.exists())
             storageDir.mkdir();
         File image = null;
@@ -350,7 +350,7 @@
     }
     
     public File getMediaDirectory() {
-        File mediaDirectory = new File(getApplicationContext().getFilesDir() + "/" + Constant.SIKKA_NET + "/");
+        File mediaDirectory = new File(getApplicationContext().getFilesDir() + "/" + Constant.AAA + "/");
         if (!mediaDirectory.exists())
             mediaDirectory.mkdirs();
         return mediaDirectory;
