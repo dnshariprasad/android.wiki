@@ -1,6 +1,6 @@
 # Android
 
-#####FLOW-1 (Introduction to Android)
+##### FLOW-1 (Introduction to Android)
 * Android
 * History
 * Versions
@@ -8,7 +8,7 @@
 * DVM
 * Android App Build Process
 
-#####FLOW-2 (Introduction to Android Studio)
+##### FLOW-2 (Introduction to Android Studio)
 * ABCS
 * Set Up
 * First App
@@ -17,7 +17,7 @@
 * App Folder Structure
 * Support Libraries
 
-#####FLOW-3 (Introduction to Android Programming)
+##### FLOW-3 (Introduction to Android Programming)
 * Activity (Java + XML)
 * Layouts
 * Views
@@ -28,17 +28,17 @@
 * Toast
 * Log
 
-#####FLOW 4: (Navigation)
+##### FLOW 4: (Navigation)
 * Intent
 * Explicit Intent
 * Implicit Intent (Including Cam, Gal,email,browser and map)
 
-#####FLOW 5: (Storage)
+##### FLOW 5: (Storage)
 * Shared Preferences
 * Internal Storage/External Storage
 * SQLite Databases
 
-#####FLOW 6: (Network Concepts)
+##### FLOW 6: (Network Concepts)
 * Tasks(Quick,very Quick, Long)
 * What is web Services ?
 * JSON
@@ -47,29 +47,29 @@
 * Retrofit
 * Glide
 
-#####FLOW 7 : (Fragment)
+##### FLOW 7 : (Fragment)
 * Lifecycle
 * Sidemenu
 
-#####FLOW 8 : (Broadcastreceiver)
+##### FLOW 8 : (Broadcastreceiver)
 * System broadcasts
 * Custom Broadcast Receiver
 * Notification
 * GCM/FCM
 
-#####FLOW 9 : (Service)
+##### FLOW 9 : (Service)
 * Started Service
 * Bound Service
 * Intent Service
 
-#####FLOW 10 : (Content Providers)
+##### FLOW 10 : (Content Providers)
 
-#####FLOW 11 : (Google API)
+##### FLOW 11 : (Google API)
 * Sign in with Google
 * Google Maps
 * Places
 
-#####FLOW 12: (Miscellaneous)
+##### FLOW 12: (Miscellaneous)
 * ProGuard
 * Build System - Gradle
 * Publishing Android Application
