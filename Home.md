@@ -69,7 +69,11 @@
 * Google Maps
 * Places
 
-##### FLOW 12: (Miscellaneous)
+##### FLOW 13: (Jetpack)
+
+* Android Jetpack
+
+##### FLOW 14: (Miscellaneous)
 * ProGuard
 * Build System - Gradle
 * Publishing Android Application
