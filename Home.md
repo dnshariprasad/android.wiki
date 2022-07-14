@@ -19,10 +19,12 @@
 * Support Libraries
 
 ##### FLOW-3 (Introduction to Android Programming)
-* Activity (Java + XML)
+* Activity (Java/ Kotlin + XML)
 * Layouts
 * Views
 * R.java
+* findViewById()
+* Data Binding
 * Event Handling
 * Activity Lifecycle
 * Styles & Themes
