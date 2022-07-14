@@ -7,6 +7,7 @@
 * Architecture
 * DVM
 * Android App Build Process
+* ADB
 
 ##### FLOW-2 (Introduction to Android Studio)
 * ABCS
